@@ -3,7 +3,7 @@ package dev.spectra.xray.mixin;
 import dev.spectra.xray.XrayConfig;
 import net.minecraft.block.BlockState;
 import net.minecraft.client.render.block.BlockModelRenderer;
-import net.minecraft.client.render.block.BlockModelPart;
+import net.minecraft.client.render.model.BlockModelPart;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.BlockRenderView;
 import org.spongepowered.asm.mixin.Mixin;
