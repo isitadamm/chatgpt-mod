@@ -4,7 +4,13 @@ Fabric client mod for Minecraft 1.21.11.
 
 ## Build
 
-The GitHub Actions workflow builds the remapped mod jar with Java 21 and publishes it as a downloadable workflow artifact.
+Use Java 21 and Gradle 8.12 or newer, then run:
+
+```powershell
+gradle build
+```
+
+The remapped mod jar will be in `build/libs/`.
 
 ## Controls
 
